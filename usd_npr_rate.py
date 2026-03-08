@@ -13,7 +13,7 @@ df = data[['Close']].rename(columns={'Close': 'USD_NPR'})
 
 df.index.name = "Date"
 df.reset_index(inplace=True)
-
+df['USD_NPR'] = df['USD_NPR'].round(2)
 df.to_csv("usd_npr_rate.csv", index=False)
 
 print("Saved exchange rate → usd_npr_rate.csv")

@@ -55,6 +55,7 @@ df_silver = scrape_prices(silver_url, "silverHistoryTable", "Silver_NPR")
 # -----------------------
 df = pd.merge(df_gold, df_silver, on="Date", how="outer")
 df.sort_values("Date", ascending=False, inplace=True)
+df = df.round(2)
 df.to_csv("nepal_gold_silver.csv", index=False)
 print("Saved Nepal gold + silver data → nepal_gold_silver.csv")
 

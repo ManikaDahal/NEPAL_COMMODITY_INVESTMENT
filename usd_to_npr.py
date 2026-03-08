@@ -33,6 +33,7 @@ df['Copper_NPR_per_gram'] = (df['Copper_USD'] / POUND_TO_GRAM) * df['USD_NPR']
 final_df = df[['Date','Gold_NPR_per_gram','Silver_NPR_per_gram','Copper_NPR_per_gram','Platinum_NPR_per_gram']]
 
 # Save file
+final_df.iloc[:,1:] = final_df.iloc[:,1:].round(2)
 final_df.to_csv("commodities_npr_daily.csv", index=False)
 
 print("Converted commodity prices to NPR per gram → commodities_npr_daily.csv")

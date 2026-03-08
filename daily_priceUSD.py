@@ -46,6 +46,7 @@ all_data.index.name = 'Date'
 all_data.reset_index(inplace=True)
 
 # Save
+all_data = all_data.round(2)
 all_data.to_csv('commodities_usd.csv', index=False)
 
 print("Saved cleaned commodity prices → commodities_usd.csv")

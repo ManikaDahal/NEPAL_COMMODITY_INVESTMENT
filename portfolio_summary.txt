@@ -1,0 +1,10 @@
+===== Portfolio Summary =====
+Total Invested: NPR 4860000.00
+Total Portfolio Value: NPR 23829463.72
+Total Gain: NPR 18969463.72
+
+Total Units Held:
+Gold: 339.2115
+Silver: 21925.3922
+Copper: 1885341.4431
+Platinum: 344.072
